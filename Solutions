@@ -62,7 +62,7 @@ public:
 time complexity= O(n)
 try finding keywords like subarray and if array contains negative and if they asked largest , smallest there is high chance that kadans's will be applied.
 
-QUESTION-189
+QUESTION-169
 VOTING ALGORITHM
 MAJORITY ELEMENT
 class Solution {
@@ -86,3 +86,4 @@ public:
        return candidate;
     }
 };
+Time complexity- O(n)
