@@ -59,4 +59,5 @@ public:
         return maxsum;
     }
 };
+time complexity= O(n)
 try finding keywords like subarray and if array contains negative and if they asked largest , smallest there is high chance that kadans's will be applied.
