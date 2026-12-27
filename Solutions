@@ -87,3 +87,21 @@ public:
     }
 };
 Time complexity- O(n)
+
+QUESTION-MISSING NUMBER
+class Solution {
+public:
+    int missingNumber(vector<int>& nums) {
+        vector<int> nums2;
+        int sum=0;
+        for(int i=0;i<nums.size();i++){
+        int sum=sum+nums[i];
+        }
+        int n=nums.size();
+        int actualsum = (n*(n+1))/2;
+        int ans = actualsum-sum;
+        return ans;
+    }
+    
+};
+Time complexity- O(n)
