@@ -7,6 +7,15 @@ This repository contains my solutions to Data Structures and Algorithms (DSA) pr
 - Hashing (`unordered_set`, `unordered_map`)
 - Prefix / Suffix Arrays
 - Two Pointers
+- 
+## Problems Solved
+
+| # | Problem | Concept Used | Platform |
+|---|---------|--------------|----------|
+| 1 | Longest Consecutive Sequence | Hash Set (`unordered_set`) | LeetCode |
+| 2 | Trapping Rain Water | Prefix & Suffix Max Arrays | LeetCode |
+| 3 | Valid Anagram | Frequency Array | LeetCode |
+| 4 | Rotate String | String Concatenation & Matching | LeetCode |
 
 ## Goals
 - Build strong problem-solving intuition and C++ STL fluency.
