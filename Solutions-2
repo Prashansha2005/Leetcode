@@ -53,5 +53,35 @@ public:
           return longest;
     }
 };
-
-
+ OPTIMAL APPROACH- USING HASHSET
+ class Solution {
+public:
+    int longestConsecutive(vector<int>& nums) {
+          unordered_set <int> s;
+          int longest=0;
+          int length=1;
+          int current;
+          for(int i=0;i<nums.size();i++){
+            s.insert(nums[i]);
+          }
+         
+          for(int num : s){
+             
+             if(!s.contains(num - 1)){
+                length=1;
+             current=num;
+          while(s.contains(current+1)){
+            length++;
+            current++;
+           
+          }
+          if(longest<length){
+            longest=length;
+          }
+             }
+          
+          }
+          return longest;
+    }
+};
+Time complexity= O(n)
