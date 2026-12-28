@@ -1,0 +1,31 @@
+QUESTION-128 LONGEST CONSECUTIVE SEQUENCE
+BRUTE FORCE-
+class Solution {
+public:
+    int longestConsecutive(vector<int>& nums) {
+          int length,longest=0;
+        for(int i=0;i<nums.size();i++){
+            int num=nums[i];
+          length=1;
+            while(true){
+                bool found= false;
+                for(int j=0;j<nums.size();j++){
+                  if(nums[j]==num+1){
+                    found=true;
+                  }
+                }
+             if(found==true){
+                length++;
+                num++;
+                if(length>longest){
+                    longest=length;
+                }
+             }else{
+                break;
+             }
+
+            }
+        }
+        return longest;
+    }
+};
