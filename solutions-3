@@ -87,3 +87,37 @@ public:
     }
 };
 Time complexity-O(n)
+
+
+QUESTION-INTERSECTION OF TWO LINKED LISTS
+/**
+ * Definition for singly-linked list.
+ * struct ListNode {
+ *     int val;
+ *     ListNode *next;
+ *     ListNode(int x) : val(x), next(NULL) {}
+ * };
+ */
+class Solution {
+public:
+    ListNode *getIntersectionNode(ListNode *headA, ListNode *headB) {
+        ListNode* A=headA;
+        ListNode* B= headB;
+        while(headA!= headB){
+            if(headA == nullptr){
+                headA=B;
+            }
+            else{
+                headA=headA->next;
+            }
+            if(headB==nullptr){
+                headB=A;
+            }
+            else{
+                headB=headB->next;
+            }
+        }
+        return headA;
+    }
+};
+Time complexity-O(N)
