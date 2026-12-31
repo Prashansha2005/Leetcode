@@ -53,3 +53,34 @@ public:
         return st.empty();
     }
 };
+
+QUESTION-EVALUATE REVERSE POLISH NOTATION
+class Solution {
+public:
+    int evalRPN(vector<string>& tokens) {
+        stack<int> st;
+        int a,b,c;
+        for(string cr :tokens){
+           if(cr=="*" || cr=="/" || cr=="+" || cr=="-")
+           {
+            a=st.top();
+            st.pop();
+            b=st.top();
+            st.pop();
+            if(cr=="+"){ c=a+b;
+            }
+            if(cr=="-"){ c=b-a;
+            }
+            if(cr=="/"){ c=b/a;
+            }
+            if(cr=="*"){ c=a*b;
+            }
+            st.push(c);
+           }
+           else{
+            st.push(stoi(cr));
+           }
+        }
+        return st.top();
+    }
+};
