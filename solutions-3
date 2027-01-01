@@ -179,3 +179,37 @@ public:
     }
 }; 
 Time complexity- O(n)
+
+QUESTION- REVERSE A LINKED LIST II
+class Solution {
+public:
+    ListNode* reverseBetween(ListNode* head, int left, int right) {
+        ListNode* current= head;
+        ListNode* prev2=current;
+        ListNode* nxt;
+        ListNode* prev=nullptr;
+        
+    
+        for(int i=0;i<left-1;i++){
+            prev2=current;
+            current=current->next;
+        }
+        for(int i=0;i<right-left+1;i++){
+            nxt=current->next;
+            current->next=prev;
+            prev=current;
+            current=nxt;
+        }
+        if(left==1){
+            head=prev;
+            prev2->next=current;
+        }
+         else{
+            prev2->next->next=nxt;
+            prev2->next=prev;
+
+        }
+        return head;
+    }
+};
+Time Complexity- O(n)
