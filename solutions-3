@@ -213,3 +213,23 @@ public:
     }
 };
 Time Complexity- O(n)
+
+QUESTION- REVERSE THE LINKED LIST
+class Solution {
+public:
+    ListNode* reverseList(ListNode* head) {
+        ListNode* prev=nullptr;
+        ListNode* current=head;
+        ListNode* nxt;
+        while(current!= nullptr){
+            nxt=current->next;
+            current->next=prev;
+            prev=current;
+            current=nxt;
+
+        }
+        
+        return prev;
+    }
+};
+Time complexity- O(N)
