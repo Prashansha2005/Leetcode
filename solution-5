@@ -118,3 +118,35 @@ return st1==st2;
     }
 };
 Time complexity=O(n)
+
+QUESTION-MAKE THE STRING GREAT
+class Solution {
+public:
+    string makeGood(string s) {
+        stack<char> st;
+        for(char ch:s){
+            
+                if(!st.empty() && abs(ch-st.top())==32){
+                    st.pop();
+                }
+               
+            else {
+                st.push(ch);
+            }
+            
+  
+      }
+       string ans = "";
+        while (!st.empty()) {
+            ans =ans+ st.top();
+            st.pop();
+        }
+        reverse(ans.begin(), ans.end());
+        
+        return ans;
+        
+     
+    }
+};
+Time complexity=O(N)
+Space complexity=O(N)
